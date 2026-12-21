@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, the landlord can enter the premises in an emergency without notice.\", \"citations\": [{\"clause\": \"C10\", \"quote\": \"Landlord may enter the Premises to inspect, make repairs or show the Premises to prospective tenants or buyers, after giving Tenant at least twenty-four (24) hours' notice, except in an emergency.\"}]}",
+ "usage": {
+  "input_tokens": 426,
+  "output_tokens": 86,
+  "ms": 10657
+ }
+}

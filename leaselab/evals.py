@@ -24,6 +24,10 @@ from .stats import percentile, wilson
 
 PROMPTS = {
     "default": SYSTEM,
+    # The default rules plus one: a conditional rule answers the question. Targets the
+    # over-refusal on "Can I have a dog?" ("No dogs ... without Landlord's prior written consent").
+    "conditional": SYSTEM + "\n- A rule with a condition still answers the question. For example, if pets are not permitted "
+                            "without the landlord's written consent, answer that they need written consent, and cite that rule.",
     # A shorter prompt, kept so the lab can measure whether the detailed rules matter.
     "minimal": 'Answer the question from the lease clauses. Reply with JSON: {"status": "answered" or "not_stated", '
                '"answer": "...", "citations": [{"clause": "C1", "quote": "exact words"}]}.',

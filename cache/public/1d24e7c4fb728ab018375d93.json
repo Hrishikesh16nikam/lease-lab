@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The early termination fee is one month's rent.\", \"citations\": [{\"clause\": \"C14\", \"quote\": \"Tenant is released from rent owed after the termination date. Tenant may end this Lease early by giving sixty (60) days' written notice and paying an early termination fee equal to one month's rent.\"}]}",
+ "usage": {
+  "input_tokens": 446,
+  "output_tokens": 80,
+  "ms": 10164
+ }
+}

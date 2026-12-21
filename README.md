@@ -38,7 +38,30 @@ From those labels: retrieval recall, answer accuracy, citation accuracy, correct
 
 **A judge you can trust.** For answers that fact matching can't score, an optional AI judge is first compared with human labels (agreement and Cohen's kappa) before its verdicts count.
 
-## Results so far: retrieval (30 answerable questions)
+## Results
+
+All runs use the 40-question public set and a free local model (Qwen 2.5 7B through Ollama) on a laptop.
+
+### Answer quality
+
+| | Detailed prompt (baseline) | Minimal prompt |
+| --- | --- | --- |
+| Overall | **95%** (38/40) | 92% (37/40) |
+| Answer accuracy | 93% (28/30) | 93% (28/30) |
+| Citation accuracy | 100% (28/28) | 100% (30/30) |
+| Correct refusals | **100%** (10/10) | 90% (9/10) |
+| Hallucinations | **0/10** | 1/10 |
+| Unverified answers | 0 | 0 |
+| Tokens | 14,496 | 10,707 |
+| Median latency | 8.1 s | 11.4 s |
+
+**What the regression gate caught.** Removing the detailed rules saved about a quarter of the tokens, but the model then answered "Can I paint the walls?", which this lease doesn't answer, by citing the *Lead Paint Disclosure*: keyword retrieval matched "paint", and without the rules the model answered from it. The quote was real, which is what makes this kind of error dangerous. `compare` flagged the run as a regression and named the question.
+
+**What still fails.**
+- *Can I have a dog?* The detailed prompt replied "not stated", although the lease says dogs need the landlord's written consent: a conditional rule read as no answer. The `conditional` prompt (`configs/local-qwen-conditional.json`) targets this.
+- *How do I send an official notice?* A retrieval miss (below).
+
+### Retrieval (30 answerable questions)
 
 | Setup | Retrieval recall (95% interval) |
 | --- | --- |
@@ -47,11 +70,12 @@ From those labels: retrieval recall, answer accuracy, citation accuracy, correct
 | 4 clauses retrieved, lease-specific synonyms (baseline) | 97% (83–99%) |
 
 - Lease-specific synonyms ("dog" → "pets", "break the lease" → "early termination") gave the largest gain.
-- The one remaining miss, "How do I send an official notice to the landlord?", retrieves *Entry by Landlord* instead of *Notices*: "notice" appears in several sections. Boosting section headings didn't fix it at 4 clauses.
-- **The confidence intervals overlap.** With 30 questions, 93% and 97% are not reliably different. That is the main reason for adding questions from real leases: more questions make real differences measurable.
-- For 5 of the 10 unanswerable questions, retrieval finds nothing relevant, so the app refuses without calling the model at all.
+- The remaining miss, "How do I send an official notice to the landlord?", retrieves *Entry by Landlord* instead of *Notices*, because "notice" appears in several sections.
+- For 5 of the 10 unanswerable questions, retrieval finds nothing relevant, so the app refuses without calling the model.
 
-Answer-quality results (accuracy, citations, refusals, hallucinations and cost) come from model runs; see [EXPERIMENTS.md](EXPERIMENTS.md).
+### Reading these numbers honestly
+
+With 40 questions, confidence intervals are wide: 0 hallucinations out of 10 is consistent with a true rate anywhere from 0% to 28%. The differences above are real observations on these questions, not proof of general rates. Adding question sets from real leases (kept private) is the next step toward tighter intervals.
 
 ## Try it
 

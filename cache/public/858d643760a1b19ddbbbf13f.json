@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The lease starts on September 1, 2026.\", \"citations\": [{\"clause\": \"C4\", \"quote\": \"The term of this Lease begins on September 1, 2026\"}]}",
+ "usage": {
+  "input_tokens": 356,
+  "output_tokens": 58,
+  "ms": 7893
+ }
+}

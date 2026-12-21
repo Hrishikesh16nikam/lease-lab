@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"You will get your security deposit back within thirty (30) days after the Lease ends, less any lawful deductions itemized in writing.\", \"citations\": [{\"clause\": \"C7\", \"quote\": \"Landlord shall return the deposit, with interest, within thirty (30) days after the Lease ends, less any lawful deductions itemized in writing.\"}]}",
+ "usage": {
+  "input_tokens": 320,
+  "output_tokens": 87,
+  "ms": 10568
+ }
+}

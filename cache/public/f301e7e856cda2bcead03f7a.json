@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"not_stated\", \"answer\": \"The lease doesn't say.\", \"citations\": []}",
+ "usage": {
+  "input_tokens": 261,
+  "output_tokens": 25,
+  "ms": 4867
+ }
+}

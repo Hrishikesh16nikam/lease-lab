@@ -39,6 +39,7 @@ class Ollama(unittest.TestCase):
             self.assertEqual(m.last_usage["input_tokens"], 120)
         finally:
             server.shutdown()
+            server.server_close()
 
     def test_unreachable_ollama_gives_a_clear_message(self):
         m = OllamaModel("ollama:qwen2.5:7b", host="http://127.0.0.1:9")

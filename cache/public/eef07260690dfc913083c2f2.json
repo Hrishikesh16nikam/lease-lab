@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, you have to pay last month's rent upfront.\", \"citations\": [{\"clause\": \"C7\", \"quote\": \"Tenant shall pay a security deposit of $2,450.00 and last month's rent of $2,450.00.\"}]}",
+ "usage": {
+  "input_tokens": 496,
+  "output_tokens": 72,
+  "ms": 9339
+ }
+}

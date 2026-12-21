@@ -1,0 +1,1 @@
+{"name": "local-qwen-conditional", "k": 4, "max_chars": 2500, "synonyms": true, "prompt": "conditional", "model": "ollama:qwen2.5:7b"}

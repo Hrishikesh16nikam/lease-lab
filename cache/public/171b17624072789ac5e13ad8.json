@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, the security deposit earns interest.\", \"citations\": [{\"clause\": \"C7\", \"quote\": \"The security deposit will be held in a separate interest-bearing account,\"}]}",
+ "usage": {
+  "input_tokens": 318,
+  "output_tokens": 49,
+  "ms": 6906
+ }
+}

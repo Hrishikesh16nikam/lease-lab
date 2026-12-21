@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The landlord can refuse a sublet for no reason, as the lease states the consent shall not be unreasonably withheld.\", \"citations\": [{\"clause\": \"C12\", \"quote\": \"which shall not be unreasonably withheld.\"}]}",
+ "usage": {
+  "input_tokens": 427,
+  "output_tokens": 63,
+  "ms": 8522
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Rent can increase by no more than five percent when the lease renews.\", \"citations\": [{\"clause\": \"C13\", \"quote\": \"Rent for any renewal term may increase by no more than five percent.\"}]}",
+ "usage": {
+  "input_tokens": 507,
+  "output_tokens": 58,
+  "ms": 8036
+ }
+}
