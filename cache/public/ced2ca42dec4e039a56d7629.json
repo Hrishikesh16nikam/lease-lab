@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"You can pay rent through the Landlord's online portal or by check payable to Northgate Property Group LLC.\", \"citations\": [{\"clause\": \"C5\", \"quote\": \"Rent shall be paid through the Landlord's online portal or by check payable to Northgate Property Group LLC.\"}]}",
+ "usage": {
+  "input_tokens": 346,
+  "output_tokens": 72,
+  "ms": 11371
+ }
+}

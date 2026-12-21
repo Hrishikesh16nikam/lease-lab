@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"$2,450.00\", \"citations\": [{\"clause\": \"C5\", \"quote\": \"Tenant shall pay monthly rent of $2,450.00, due on the first day of each month.\"}]}",
+ "usage": {
+  "input_tokens": 347,
+  "output_tokens": 62,
+  "ms": 21886
+ }
+}

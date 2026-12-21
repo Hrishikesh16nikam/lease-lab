@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, but you need to obtain the landlord's prior written consent, which shall not be unreasonably withheld, and any approved subtenant must complete the landlord's standard application.\", \"citations\": [{\"clause\": \"C12\", \"quote\": \"Tenant shall not sublet the Premises or assign this Lease without Landlord's prior written consent, which shall not be unreasonably withheld. Any approved subtenant must complete Landlord's standard application.\"}]}",
+ "usage": {
+  "input_tokens": 194,
+  "output_tokens": 106,
+  "ms": 14340
+ }
+}

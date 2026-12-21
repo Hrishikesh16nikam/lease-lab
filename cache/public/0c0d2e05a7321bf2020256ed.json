@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The security deposit is $2,450.00.\", \"citations\": [{\"clause\": \"C7\", \"quote\": \"Tenant shall pay a security deposit of $2,450.00\"}]}",
+ "usage": {
+  "input_tokens": 280,
+  "output_tokens": 58,
+  "ms": 7901
+ }
+}

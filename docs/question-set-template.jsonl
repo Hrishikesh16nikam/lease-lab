@@ -1,0 +1,2 @@
+{"id": "p01", "doc": "lease1.pdf", "category": "rent", "question": "How much is the monthly rent?", "answerable": true, "expected_sections": ["4"], "facts": ["2,100"]}
+{"id": "p02", "doc": "lease1.pdf", "category": "unanswerable", "question": "Is there a gym in the building?", "answerable": false, "expected_sections": [], "facts": []}

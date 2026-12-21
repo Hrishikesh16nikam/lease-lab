@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"not_stated\", \"answer\": \"The provided lease clauses do not mention any requirement for renter's insurance.\", \"citations\": []}",
+ "usage": {
+  "input_tokens": 320,
+  "output_tokens": 34,
+  "ms": 6289
+ }
+}

@@ -1,0 +1,8 @@
+# Real leases and anything derived from them never leave this machine.
+data/private/
+!data/private/README.md
+__pycache__/
+*.pyc
+.venv/
+.env
+runs/

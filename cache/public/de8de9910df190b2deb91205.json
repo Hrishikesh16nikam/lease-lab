@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"No, smoking is prohibited on balconies according to the lease clauses.\", \"citations\": [{\"clause\": \"C15\", \"quote\": \"Smoking of any substance is prohibited inside the Premises, in common areas and on balconies.\"}]}",
+ "usage": {
+  "input_tokens": 165,
+  "output_tokens": 63,
+  "ms": 9495
+ }
+}

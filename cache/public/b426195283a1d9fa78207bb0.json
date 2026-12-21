@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, you get one assigned storage locker in the basement.\", \"citations\": [{\"clause\": \"C3\", \"quote\": \"one assigned storage locker in the basement.\"}]}",
+ "usage": {
+  "input_tokens": 135,
+  "output_tokens": 48,
+  "ms": 8383
+ }
+}

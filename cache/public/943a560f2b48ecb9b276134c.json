@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"You should report any needed repairs through the online portal.\", \"citations\": [{\"clause\": \"C9\", \"quote\": \"Tenant shall keep the Premises clean and shall promptly report any needed repairs through the online portal.\"}]}",
+ "usage": {
+  "input_tokens": 298,
+  "output_tokens": 58,
+  "ms": 7908
+ }
+}

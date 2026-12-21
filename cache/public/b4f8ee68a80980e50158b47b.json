@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The tenant is responsible for replacing smoke detector batteries.\", \"citations\": [{\"clause\": \"C9\", \"quote\": \"Tenant is responsible for replacing light bulbs and smoke detector batteries.\"}]}",
+ "usage": {
+  "input_tokens": 272,
+  "output_tokens": 50,
+  "ms": 7141
+ }
+}

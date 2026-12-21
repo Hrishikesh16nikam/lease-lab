@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"A late fee is charged when rent remains unpaid for thirty (30) days after it is due.\", \"citations\": [{\"clause\": \"C6\", \"quote\": \"If rent remains unpaid thirty (30) days after it is due, Tenant shall pay a late fee of $50.00.\"}]}",
+ "usage": {
+  "input_tokens": 190,
+  "output_tokens": 78,
+  "ms": 12514
+ }
+}

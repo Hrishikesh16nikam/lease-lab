@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Rent is due on the first day of each month.\", \"citations\": [{\"clause\": \"C5\", \"quote\": \"Tenant shall pay monthly rent of $2,450.00, due on the first day of each month.\"}]}",
+ "usage": {
+  "input_tokens": 454,
+  "output_tokens": 64,
+  "ms": 8599
+ }
+}

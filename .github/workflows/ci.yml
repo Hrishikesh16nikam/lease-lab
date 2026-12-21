@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Retrieval regression gate (free, no API key)
+        run: |
+          python -m leaselab eval --set data/public/sample-lease.qa.jsonl --docs data/public --config configs/baseline.json --retrieval-only --out runs/ci-retrieval.json
+          python -m leaselab compare baselines/public-retrieval.json runs/ci-retrieval.json
+      - name: Answer-quality regression gate (replays committed model replies, no API key)
+        if: hashFiles('baselines/public-full.json') != ''
+        run: |
+          python -m leaselab eval --set data/public/sample-lease.qa.jsonl --docs data/public --config configs/local-qwen.json --cache cache/public --cache-only --out runs/ci-full.json
+          python -m leaselab compare baselines/public-full.json runs/ci-full.json

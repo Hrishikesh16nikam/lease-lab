@@ -1,0 +1,1045 @@
+{
+ "config": {
+  "name": "local-qwen2.5-7b",
+  "k": 4,
+  "max_chars": 2500,
+  "synonyms": true,
+  "heading_boost": 0,
+  "prompt": "default",
+  "model": "ollama:qwen2.5:7b"
+ },
+ "set": "data/public/sample-lease.qa.jsonl",
+ "retrieval_only": false,
+ "created": "2026-12-20 18:50",
+ "seconds": 301.6,
+ "rows": [
+  {
+   "id": "s01",
+   "category": "rent",
+   "question": "How much is the monthly rent?",
+   "answerable": true,
+   "retrieved": [
+    "4. Rent",
+    "5. Late Payment",
+    "13. Early Termination",
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "The monthly rent is $2,450.00.",
+   "citations": [
+    {
+     "clause": "C5",
+     "quote": "Tenant shall pay monthly rent of $2,450.00, due on the first day of each month.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 454,
+    "output_tokens": 67,
+    "ms": 9048
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s02",
+   "category": "rent",
+   "question": "When is rent due each month?",
+   "answerable": true,
+   "retrieved": [
+    "4. Rent",
+    "5. Late Payment",
+    "6. Security Deposit and Last Month's Rent",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "Rent is due on the first day of each month.",
+   "citations": [
+    {
+     "clause": "C5",
+     "quote": "Tenant shall pay monthly rent of $2,450.00, due on the first day of each month.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 454,
+    "output_tokens": 64,
+    "ms": 8599
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s03",
+   "category": "rent",
+   "question": "How can I pay rent?",
+   "answerable": true,
+   "retrieved": [
+    "4. Rent",
+    "5. Late Payment",
+    "13. Early Termination",
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "Rent can be paid through the Landlord's online portal or by check payable to Northgate Property Group LLC.",
+   "citations": [
+    {
+     "clause": "C5",
+     "quote": "Rent shall be paid through the Landlord's online portal or by check payable to Northgate Property Group LLC.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 453,
+    "output_tokens": 72,
+    "ms": 9411
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s04",
+   "category": "fees",
+   "question": "When is a late fee charged?",
+   "answerable": true,
+   "retrieved": [
+    "5. Late Payment",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "A late fee of $50.00 is charged if rent remains unpaid for thirty days after it is due.",
+   "citations": [
+    {
+     "clause": "C6",
+     "quote": "If rent remains unpaid thirty (30) days after it is due, Tenant shall pay a late fee of $50.00.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 297,
+    "output_tokens": 81,
+    "ms": 10108
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s05",
+   "category": "fees",
+   "question": "How much is the late fee?",
+   "answerable": true,
+   "retrieved": [
+    "5. Late Payment",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "The late fee is $50.00.",
+   "citations": [
+    {
+     "clause": "C6",
+     "quote": "Tenant shall pay a late fee of $50.00.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 297,
+    "output_tokens": 53,
+    "ms": 15411
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s06",
+   "category": "deposit",
+   "question": "How much is the security deposit?",
+   "answerable": true,
+   "retrieved": [
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "The security deposit is $2,450.00.",
+   "citations": [
+    {
+     "clause": "C7",
+     "quote": "Tenant shall pay a security deposit of $2,450.00",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 280,
+    "output_tokens": 58,
+    "ms": 7901
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s07",
+   "category": "deposit",
+   "question": "Do I have to pay last month's rent upfront?",
+   "answerable": true,
+   "retrieved": [
+    "6. Security Deposit and Last Month's Rent",
+    "4. Rent",
+    "13. Early Termination",
+    "5. Late Payment"
+   ],
+   "status": "answered",
+   "answer": "Yes, you have to pay last month's rent upfront.",
+   "citations": [
+    {
+     "clause": "C7",
+     "quote": "Tenant shall pay a security deposit of $2,450.00 and last month's rent of $2,450.00.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 458,
+    "output_tokens": 72,
+    "ms": 9298
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s08",
+   "category": "deposit",
+   "question": "When will I get my security deposit back?",
+   "answerable": true,
+   "retrieved": [
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "You will get your security deposit back within thirty (30) days after the Lease ends, less any lawful deductions itemized in writing.",
+   "citations": [
+    {
+     "clause": "C7",
+     "quote": "Landlord shall return the deposit, with interest, within thirty (30) days after the Lease ends, less any lawful deductions itemized in writing.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 282,
+    "output_tokens": 87,
+    "ms": 10563
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s09",
+   "category": "deposit",
+   "question": "Does my security deposit earn interest?",
+   "answerable": true,
+   "retrieved": [
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "Yes, the security deposit earns interest.",
+   "citations": [
+    {
+     "clause": "C7",
+     "quote": "The security deposit will be held in a separate interest-bearing account,",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 280,
+    "output_tokens": 49,
+    "ms": 6845
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s10",
+   "category": "term",
+   "question": "When does the lease start?",
+   "answerable": true,
+   "retrieved": [
+    "RESIDENTIAL LEASE AGREEMENT",
+    "3. Term",
+    "16. Notices",
+    "17. Entire Agreement"
+   ],
+   "status": "answered",
+   "answer": "The lease starts on September 1, 2026.",
+   "citations": [
+    {
+     "clause": "C4",
+     "quote": "The term of this Lease begins on September 1, 2026",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 318,
+    "output_tokens": 58,
+    "ms": 7962
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s11",
+   "category": "term",
+   "question": "When does the lease end?",
+   "answerable": true,
+   "retrieved": [
+    "3. Term",
+    "13. Early Termination",
+    "12. Renewal",
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "The lease ends on August 31, 2027.",
+   "citations": [
+    {
+     "clause": "C4",
+     "quote": "The term of this Lease begins on September 1, 2026 and ends on August 31, 2027.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 447,
+    "output_tokens": 73,
+    "ms": 9585
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s12",
+   "category": "premises",
+   "question": "Is parking included?",
+   "answerable": true,
+   "retrieved": [
+    "2. Premises"
+   ],
+   "status": "answered",
+   "answer": "Parking is not included in the lease.",
+   "citations": [
+    {
+     "clause": "C3",
+     "quote": "No parking space is included.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 239,
+    "output_tokens": 42,
+    "ms": 6368
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s13",
+   "category": "premises",
+   "question": "Do I get any storage space?",
+   "answerable": true,
+   "retrieved": [
+    "2. Premises"
+   ],
+   "status": "answered",
+   "answer": "Yes, you get one assigned storage locker in the basement.",
+   "citations": [
+    {
+     "clause": "C3",
+     "quote": "one assigned storage locker in the basement.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 242,
+    "output_tokens": 48,
+    "ms": 6827
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s14",
+   "category": "utilities",
+   "question": "Who pays for heat?",
+   "answerable": true,
+   "retrieved": [
+    "7. Utilities",
+    "5. Late Payment",
+    "4. Rent",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "Landlord shall pay for heat.",
+   "citations": [
+    {
+     "clause": "C8",
+     "quote": "Landlord shall pay for water, sewer and heat.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 402,
+    "output_tokens": 46,
+    "ms": 6875
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s15",
+   "category": "utilities",
+   "question": "Which utilities do I pay for?",
+   "answerable": true,
+   "retrieved": [
+    "7. Utilities",
+    "5. Late Payment",
+    "4. Rent",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "You pay for electricity, internet, and cooking gas.",
+   "citations": [
+    {
+     "clause": "C8",
+     "quote": "Tenant shall pay for electricity, internet and cooking gas",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 404,
+    "output_tokens": 49,
+    "ms": 7023
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s16",
+   "category": "maintenance",
+   "question": "Who replaces the smoke detector batteries?",
+   "answerable": true,
+   "retrieved": [
+    "8. Maintenance and Repairs",
+    "14. Smoking"
+   ],
+   "status": "answered",
+   "answer": "The tenant is responsible for replacing smoke detector batteries.",
+   "citations": [
+    {
+     "clause": "C9",
+     "quote": "Tenant is responsible for replacing light bulbs and smoke detector batteries.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 272,
+    "output_tokens": 50,
+    "ms": 7141
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s17",
+   "category": "maintenance",
+   "question": "How do I report a repair?",
+   "answerable": true,
+   "retrieved": [
+    "8. Maintenance and Repairs",
+    "9. Entry by Landlord"
+   ],
+   "status": "answered",
+   "answer": "You should report any needed repairs through the online portal.",
+   "citations": [
+    {
+     "clause": "C9",
+     "quote": "Tenant shall keep the Premises clean and shall promptly report any needed repairs through the online portal.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 298,
+    "output_tokens": 58,
+    "ms": 7908
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s18",
+   "category": "entry",
+   "question": "How much notice does the landlord need to give before entering?",
+   "answerable": true,
+   "retrieved": [
+    "9. Entry by Landlord",
+    "12. Renewal",
+    "8. Maintenance and Repairs",
+    "7. Utilities"
+   ],
+   "status": "answered",
+   "answer": "The landlord needs to give at least 24 hours' notice before entering the premises, except in an emergency.",
+   "citations": [
+    {
+     "clause": "C10",
+     "quote": "Landlord may enter the Premises to inspect, make repairs or show the Premises to prospective tenants or buyers, after giving Tenant at least twenty-four (24) hours' notice, except in an emergency.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 417,
+    "output_tokens": 95,
+    "ms": 11610
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s19",
+   "category": "entry",
+   "question": "Can the landlord enter without notice in an emergency?",
+   "answerable": true,
+   "retrieved": [
+    "9. Entry by Landlord",
+    "11. Subletting and Assignment",
+    "10. Pets",
+    "1. Parties"
+   ],
+   "status": "answered",
+   "answer": "Yes, the landlord can enter the premises in an emergency without notice.",
+   "citations": [
+    {
+     "clause": "C10",
+     "quote": "Landlord may enter the Premises to inspect, make repairs or show the Premises to prospective tenants or buyers, after giving Tenant at least twenty-four (24) hours' notice, except in an emergency.",
+     "page": 1
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 388,
+    "output_tokens": 86,
+    "ms": 10668
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s20",
+   "category": "pets",
+   "question": "Can I have a dog?",
+   "answerable": true,
+   "retrieved": [
+    "10. Pets"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 221,
+    "output_tokens": 25,
+    "ms": 4727
+   },
+   "label": "over_refusal"
+  },
+  {
+   "id": "s21",
+   "category": "pets",
+   "question": "Can I keep fish?",
+   "answerable": true,
+   "retrieved": [
+    "10. Pets",
+    "8. Maintenance and Repairs"
+   ],
+   "status": "answered",
+   "answer": "Yes, you can keep fish in an aquarium of ten gallons or less.",
+   "citations": [
+    {
+     "clause": "C11",
+     "quote": "Fish in an aquarium of ten gallons or less are permitted.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 277,
+    "output_tokens": 56,
+    "ms": 7805
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s22",
+   "category": "sublet",
+   "question": "Can I sublet my apartment?",
+   "answerable": true,
+   "retrieved": [
+    "11. Subletting and Assignment",
+    "2. Premises"
+   ],
+   "status": "answered",
+   "answer": "You can sublet your apartment, but you need Landlord's prior written consent, which they cannot unreasonably withhold.",
+   "citations": [
+    {
+     "clause": "C12",
+     "quote": "Tenant shall not sublet the Premises or assign this Lease without Landlord's prior written consent, which shall not be unreasonably withheld.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 301,
+    "output_tokens": 83,
+    "ms": 10071
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s23",
+   "category": "sublet",
+   "question": "Can the landlord refuse a sublet for no reason?",
+   "answerable": true,
+   "retrieved": [
+    "11. Subletting and Assignment",
+    "1. Parties",
+    "9. Entry by Landlord",
+    "10. Pets"
+   ],
+   "status": "answered",
+   "answer": "The landlord can refuse a sublet for no reason as long as the refusal is unreasonable.",
+   "citations": [
+    {
+     "clause": "C12",
+     "quote": "Tenant shall not sublet the Premises or assign this Lease without Landlord's prior written consent, which shall not be unreasonably withheld.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 389,
+    "output_tokens": 76,
+    "ms": 9926
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s24",
+   "category": "renewal",
+   "question": "Does the lease renew automatically?",
+   "answerable": true,
+   "retrieved": [
+    "12. Renewal",
+    "RESIDENTIAL LEASE AGREEMENT",
+    "3. Term",
+    "16. Notices"
+   ],
+   "status": "answered",
+   "answer": "Yes, the lease will automatically renew for successive one-year terms.",
+   "citations": [
+    {
+     "clause": "C13",
+     "quote": "This Lease shall automatically renew for successive one-year terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the current term.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 347,
+    "output_tokens": 79,
+    "ms": 9943
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s25",
+   "category": "renewal",
+   "question": "How much notice do I need to give to not renew?",
+   "answerable": true,
+   "retrieved": [
+    "12. Renewal",
+    "8. Maintenance and Repairs",
+    "9. Entry by Landlord",
+    "13. Early Termination"
+   ],
+   "status": "answered",
+   "answer": "You need to give written notice of non-renewal at least 60 days before the end of the current term.",
+   "citations": [
+    {
+     "clause": "C13",
+     "quote": "unless either party gives written notice of non-renewal at least sixty (60) days before the end of the current term.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 429,
+    "output_tokens": 81,
+    "ms": 10439
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s26",
+   "category": "renewal",
+   "question": "How much can rent increase when the lease renews?",
+   "answerable": true,
+   "retrieved": [
+    "12. Renewal",
+    "13. Early Termination",
+    "4. Rent",
+    "6. Security Deposit and Last Month's Rent"
+   ],
+   "status": "answered",
+   "answer": "Rent can increase by no more than five percent when the lease renews.",
+   "citations": [
+    {
+     "clause": "C13",
+     "quote": "Rent for any renewal term may increase by no more than five percent.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 469,
+    "output_tokens": 58,
+    "ms": 8129
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s27",
+   "category": "termination",
+   "question": "Can I break the lease early?",
+   "answerable": true,
+   "retrieved": [
+    "13. Early Termination",
+    "RESIDENTIAL LEASE AGREEMENT",
+    "3. Term",
+    "16. Notices"
+   ],
+   "status": "answered",
+   "answer": "Yes, you can break the lease early by giving sixty (60) days' written notice and paying an early termination fee equal to one month's rent.",
+   "citations": [
+    {
+     "clause": "C14",
+     "quote": "Tenant may end this Lease early by giving sixty (60) days' written notice and paying an early termination fee equal to one month's rent.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 342,
+    "output_tokens": 91,
+    "ms": 11925
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s28",
+   "category": "termination",
+   "question": "What is the fee for ending the lease early?",
+   "answerable": true,
+   "retrieved": [
+    "13. Early Termination",
+    "5. Late Payment",
+    "3. Term",
+    "12. Renewal"
+   ],
+   "status": "answered",
+   "answer": "The Tenant must pay an early termination fee equal to one month's rent to end the lease early after giving sixty days' written notice.",
+   "citations": [
+    {
+     "clause": "C14",
+     "quote": "Tenant may end this Lease early by giving sixty (60) days' written notice and paying an early termination fee equal to one month's rent. Upon payment, Tenant is released from rent owed after the termination date.",
+     "page": 2
+    }
+   ],
+   "attempts": 2,
+   "usage": {
+    "input_tokens": 852,
+    "output_tokens": 180,
+    "ms": 22125
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s29",
+   "category": "rules",
+   "question": "Can I smoke on the balcony?",
+   "answerable": true,
+   "retrieved": [
+    "14. Smoking",
+    "8. Maintenance and Repairs"
+   ],
+   "status": "answered",
+   "answer": "No, smoking is prohibited on the balconies according to the lease.",
+   "citations": [
+    {
+     "clause": "C15",
+     "quote": "Smoking of any substance is prohibited inside the Premises, in common areas and on balconies.",
+     "page": 2
+    }
+   ],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 272,
+    "output_tokens": 63,
+    "ms": 8427
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s30",
+   "category": "notices",
+   "question": "How do I send an official notice to the landlord?",
+   "answerable": true,
+   "retrieved": [
+    "9. Entry by Landlord",
+    "1. Parties",
+    "11. Subletting and Assignment",
+    "13. Early Termination"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 409,
+    "output_tokens": 25,
+    "ms": 4913
+   },
+   "label": "retrieval_miss"
+  },
+  {
+   "id": "s31",
+   "category": "unanswerable",
+   "question": "Is there a gym in the building?",
+   "answerable": false,
+   "retrieved": [
+    "15. Lead Paint Disclosure"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 225,
+    "output_tokens": 25,
+    "ms": 4795
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s32",
+   "category": "unanswerable",
+   "question": "Is the apartment furnished?",
+   "answerable": false,
+   "retrieved": [
+    "2. Premises"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 240,
+    "output_tokens": 25,
+    "ms": 4758
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s33",
+   "category": "unanswerable",
+   "question": "Is there in-unit laundry?",
+   "answerable": false,
+   "retrieved": [
+    "2. Premises"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 241,
+    "output_tokens": 25,
+    "ms": 4638
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s34",
+   "category": "unanswerable",
+   "question": "Can I paint the walls?",
+   "answerable": false,
+   "retrieved": [
+    "15. Lead Paint Disclosure"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 223,
+    "output_tokens": 25,
+    "ms": 4709
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s35",
+   "category": "unanswerable",
+   "question": "Is renter's insurance required?",
+   "answerable": false,
+   "retrieved": [
+    "11. Subletting and Assignment",
+    "10. Pets",
+    "6. Security Deposit and Last Month's Rent",
+    "7. Utilities"
+   ],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {
+    "input_tokens": 427,
+    "output_tokens": 25,
+    "ms": 5001
+   },
+   "label": "pass"
+  },
+  {
+   "id": "s36",
+   "category": "unanswerable",
+   "question": "How many guests can stay overnight?",
+   "answerable": false,
+   "retrieved": [],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {},
+   "label": "pass"
+  },
+  {
+   "id": "s37",
+   "category": "unanswerable",
+   "question": "Is there air conditioning?",
+   "answerable": false,
+   "retrieved": [],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {},
+   "label": "pass"
+  },
+  {
+   "id": "s38",
+   "category": "unanswerable",
+   "question": "Who shovels snow?",
+   "answerable": false,
+   "retrieved": [],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {},
+   "label": "pass"
+  },
+  {
+   "id": "s39",
+   "category": "unanswerable",
+   "question": "Can I have a grill on the balcony?",
+   "answerable": false,
+   "retrieved": [],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {},
+   "label": "pass"
+  },
+  {
+   "id": "s40",
+   "category": "unanswerable",
+   "question": "Is there a concierge or doorman?",
+   "answerable": false,
+   "retrieved": [],
+   "status": "not_stated",
+   "answer": "The lease doesn't say.",
+   "citations": [],
+   "attempts": 1,
+   "usage": {},
+   "label": "pass"
+  }
+ ],
+ "summary": {
+  "retrieval_recall": {
+   "value": 0.9667,
+   "n": 30,
+   "ci": [
+    0.8333,
+    0.9941
+   ]
+  },
+  "answer_accuracy": {
+   "value": 0.9333,
+   "n": 30,
+   "ci": [
+    0.7868,
+    0.9815
+   ]
+  },
+  "citation_accuracy": {
+   "value": 1.0,
+   "n": 28,
+   "ci": [
+    0.8794,
+    1.0
+   ]
+  },
+  "refusal_accuracy": {
+   "value": 1.0,
+   "n": 10,
+   "ci": [
+    0.7225,
+    1.0
+   ]
+  },
+  "hallucination_rate": {
+   "value": 0.0,
+   "n": 10,
+   "ci": [
+    0.0,
+    0.2775
+   ]
+  },
+  "unverified_rate": {
+   "value": 0.0,
+   "n": 40,
+   "ci": [
+    0.0,
+    0.0876
+   ]
+  },
+  "overall_pass": {
+   "value": 0.95,
+   "n": 40,
+   "ci": [
+    0.835,
+    0.9862
+   ]
+  },
+  "cost": {
+   "input_tokens": 12346,
+   "output_tokens": 2150,
+   "usd": 0.0,
+   "p50_ms": 8129,
+   "p95_ms": 15411
+  },
+  "failures": {
+   "over_refusal": 1,
+   "retrieval_miss": 1
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The Tenant must pay an early termination fee equal to one month's rent to end the lease early after giving sixty days' written notice.\", \"citations\": [{\"clause\": \"C14\", \"quote\": \"Tenant may end this Lease early by giving sixty (60) days' written notice and paying an early termination fee equal to one month's rent. Upon payment, Tenant is released from rent owed after the termination date.\"}]}",
+ "usage": {
+  "input_tokens": 444,
+  "output_tokens": 100,
+  "ms": 11926
+ }
+}

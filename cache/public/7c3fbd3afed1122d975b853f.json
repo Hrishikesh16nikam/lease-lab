@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"not_stated\", \"answer\": \"The lease clauses do not mention in-unit laundry.\", \"citations\": [{\"clause\": \"C3\", \"quote\": \"2. Premises Landlord leases to Tenant the apartment known as Unit 4B, 128 Linden Street, Boston, Massachusetts 02115, together with one assigned storage locker in the basement. No parking space is included.\"}]}",
+ "usage": {
+  "input_tokens": 134,
+  "output_tokens": 91,
+  "ms": 12704
+ }
+}

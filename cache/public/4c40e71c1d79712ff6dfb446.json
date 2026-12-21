@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Landlord needs to give at least 24 hours' notice before entering the Premises, except in an emergency.\", \"citations\": [{\"clause\": \"C10\", \"quote\": \"Landlord may enter the Premises to inspect, make repairs or show the Premises to prospective tenants or buyers, after giving Tenant at least twenty-four (24) hours' notice, except in an emergency.\"}]}",
+ "usage": {
+  "input_tokens": 310,
+  "output_tokens": 96,
+  "ms": 13390
+ }
+}

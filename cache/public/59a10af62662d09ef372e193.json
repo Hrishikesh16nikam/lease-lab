@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, the lease will automatically renew for successive one-year terms.\", \"citations\": [{\"clause\": \"C13\", \"quote\": \"This Lease shall automatically renew for successive one-year terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the current term.\"}]}",
+ "usage": {
+  "input_tokens": 347,
+  "output_tokens": 79,
+  "ms": 9943
+ }
+}

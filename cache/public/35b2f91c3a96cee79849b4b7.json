@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"You pay for electricity, internet, and cooking gas.\", \"citations\": [{\"clause\": \"C8\", \"quote\": \"Tenant shall pay for electricity, internet and cooking gas\"}]}",
+ "usage": {
+  "input_tokens": 404,
+  "output_tokens": 49,
+  "ms": 7023
+ }
+}

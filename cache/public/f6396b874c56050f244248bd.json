@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Landlord shall pay for heat.\", \"citations\": [{\"clause\": \"C8\", \"quote\": \"Landlord shall pay for water, sewer and heat.\"}]}",
+ "usage": {
+  "input_tokens": 402,
+  "output_tokens": 46,
+  "ms": 6875
+ }
+}

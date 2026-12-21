@@ -1,0 +1,1 @@
+{"name": "local-llama3.1-8b", "k": 4, "max_chars": 2500, "synonyms": true, "prompt": "default", "model": "ollama:llama3.1:8b"}

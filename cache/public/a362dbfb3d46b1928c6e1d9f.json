@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Parking is not included in the lease.\", \"citations\": [{\"clause\": \"C3\", \"quote\": \"No parking space is included.\"}]}",
+ "usage": {
+  "input_tokens": 239,
+  "output_tokens": 42,
+  "ms": 6368
+ }
+}

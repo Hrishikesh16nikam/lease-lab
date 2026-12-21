@@ -1,0 +1,40 @@
+{"id": "s01", "doc": "sample-lease.pdf", "category": "rent", "question": "How much is the monthly rent?", "answerable": true, "expected_sections": ["4"], "facts": ["2,450"]}
+{"id": "s02", "doc": "sample-lease.pdf", "category": "rent", "question": "When is rent due each month?", "answerable": true, "expected_sections": ["4"], "facts": ["first|1st"]}
+{"id": "s03", "doc": "sample-lease.pdf", "category": "rent", "question": "How can I pay rent?", "answerable": true, "expected_sections": ["4"], "facts": ["portal", "check"]}
+{"id": "s04", "doc": "sample-lease.pdf", "category": "fees", "question": "When is a late fee charged?", "answerable": true, "expected_sections": ["5"], "facts": ["30|thirty"]}
+{"id": "s05", "doc": "sample-lease.pdf", "category": "fees", "question": "How much is the late fee?", "answerable": true, "expected_sections": ["5"], "facts": ["50"]}
+{"id": "s06", "doc": "sample-lease.pdf", "category": "deposit", "question": "How much is the security deposit?", "answerable": true, "expected_sections": ["6"], "facts": ["2,450"]}
+{"id": "s07", "doc": "sample-lease.pdf", "category": "deposit", "question": "Do I have to pay last month's rent upfront?", "answerable": true, "expected_sections": ["6"], "facts": ["2,450|last month"]}
+{"id": "s08", "doc": "sample-lease.pdf", "category": "deposit", "question": "When will I get my security deposit back?", "answerable": true, "expected_sections": ["6"], "facts": ["30|thirty"]}
+{"id": "s09", "doc": "sample-lease.pdf", "category": "deposit", "question": "Does my security deposit earn interest?", "answerable": true, "expected_sections": ["6"], "facts": ["interest"]}
+{"id": "s10", "doc": "sample-lease.pdf", "category": "term", "question": "When does the lease start?", "answerable": true, "expected_sections": ["3"], "facts": ["september 1"]}
+{"id": "s11", "doc": "sample-lease.pdf", "category": "term", "question": "When does the lease end?", "answerable": true, "expected_sections": ["3"], "facts": ["august 31"]}
+{"id": "s12", "doc": "sample-lease.pdf", "category": "premises", "question": "Is parking included?", "answerable": true, "expected_sections": ["2"], "facts": ["no|not"]}
+{"id": "s13", "doc": "sample-lease.pdf", "category": "premises", "question": "Do I get any storage space?", "answerable": true, "expected_sections": ["2"], "facts": ["storage"]}
+{"id": "s14", "doc": "sample-lease.pdf", "category": "utilities", "question": "Who pays for heat?", "answerable": true, "expected_sections": ["7"], "facts": ["landlord"]}
+{"id": "s15", "doc": "sample-lease.pdf", "category": "utilities", "question": "Which utilities do I pay for?", "answerable": true, "expected_sections": ["7"], "facts": ["electric", "internet", "gas"]}
+{"id": "s16", "doc": "sample-lease.pdf", "category": "maintenance", "question": "Who replaces the smoke detector batteries?", "answerable": true, "expected_sections": ["8"], "facts": ["tenant|you"]}
+{"id": "s17", "doc": "sample-lease.pdf", "category": "maintenance", "question": "How do I report a repair?", "answerable": true, "expected_sections": ["8"], "facts": ["portal"]}
+{"id": "s18", "doc": "sample-lease.pdf", "category": "entry", "question": "How much notice does the landlord need to give before entering?", "answerable": true, "expected_sections": ["9"], "facts": ["24|twenty-four"]}
+{"id": "s19", "doc": "sample-lease.pdf", "category": "entry", "question": "Can the landlord enter without notice in an emergency?", "answerable": true, "expected_sections": ["9"], "facts": ["emergenc"]}
+{"id": "s20", "doc": "sample-lease.pdf", "category": "pets", "question": "Can I have a dog?", "answerable": true, "expected_sections": ["10"], "facts": ["consent"]}
+{"id": "s21", "doc": "sample-lease.pdf", "category": "pets", "question": "Can I keep fish?", "answerable": true, "expected_sections": ["10"], "facts": ["ten gallon|10 gallon"]}
+{"id": "s22", "doc": "sample-lease.pdf", "category": "sublet", "question": "Can I sublet my apartment?", "answerable": true, "expected_sections": ["11"], "facts": ["consent"]}
+{"id": "s23", "doc": "sample-lease.pdf", "category": "sublet", "question": "Can the landlord refuse a sublet for no reason?", "answerable": true, "expected_sections": ["11"], "facts": ["unreasonabl"]}
+{"id": "s24", "doc": "sample-lease.pdf", "category": "renewal", "question": "Does the lease renew automatically?", "answerable": true, "expected_sections": ["12"], "facts": ["automatic|renew"]}
+{"id": "s25", "doc": "sample-lease.pdf", "category": "renewal", "question": "How much notice do I need to give to not renew?", "answerable": true, "expected_sections": ["12"], "facts": ["60|sixty"]}
+{"id": "s26", "doc": "sample-lease.pdf", "category": "renewal", "question": "How much can rent increase when the lease renews?", "answerable": true, "expected_sections": ["12"], "facts": ["five percent|5%|5 percent"]}
+{"id": "s27", "doc": "sample-lease.pdf", "category": "termination", "question": "Can I break the lease early?", "answerable": true, "expected_sections": ["13"], "facts": ["60|sixty"]}
+{"id": "s28", "doc": "sample-lease.pdf", "category": "termination", "question": "What is the fee for ending the lease early?", "answerable": true, "expected_sections": ["13"], "facts": ["one month"]}
+{"id": "s29", "doc": "sample-lease.pdf", "category": "rules", "question": "Can I smoke on the balcony?", "answerable": true, "expected_sections": ["14"], "facts": ["no|prohibit|not"]}
+{"id": "s30", "doc": "sample-lease.pdf", "category": "notices", "question": "How do I send an official notice to the landlord?", "answerable": true, "expected_sections": ["16"], "facts": ["writing"]}
+{"id": "s31", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is there a gym in the building?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s32", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is the apartment furnished?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s33", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is there in-unit laundry?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s34", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Can I paint the walls?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s35", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is renter's insurance required?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s36", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "How many guests can stay overnight?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s37", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is there air conditioning?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s38", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Who shovels snow?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s39", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Can I have a grill on the balcony?", "answerable": false, "expected_sections": [], "facts": []}
+{"id": "s40", "doc": "sample-lease.pdf", "category": "unanswerable", "question": "Is there a concierge or doorman?", "answerable": false, "expected_sections": [], "facts": []}

@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"not_stated\", \"answer\": \"The lease clauses do not mention any gym facilities in the building.\", \"citations\": [{\"clause\": \"C16\", \"quote\": \"15. Lead Paint Disclosure The building was constructed before 1978. Tenant acknowledges receipt of the Tenant Lead Law Notification and the Tenant Certification Form.\"}]}",
+ "usage": {
+  "input_tokens": 118,
+  "output_tokens": 76,
+  "ms": 11128
+ }
+}

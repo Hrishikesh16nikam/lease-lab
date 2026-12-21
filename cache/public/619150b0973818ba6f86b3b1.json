@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, the landlord can refuse a sublet for no reason as long as the refusal is not unreasonable.\", \"citations\": [{\"clause\": \"C12\", \"quote\": \"Tenant shall not sublet the Premises or assign this Lease without Landlord's prior written consent, which shall not be unreasonably withheld.\"}]}",
+ "usage": {
+  "input_tokens": 282,
+  "output_tokens": 79,
+  "ms": 11814
+ }
+}

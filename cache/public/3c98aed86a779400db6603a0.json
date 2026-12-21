@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"No, you cannot have a dog according to the lease clauses.\", \"citations\": [{\"clause\": \"C11\", \"quote\": \"No dogs or cats are permitted without Landlord's prior written consent.\"}]}",
+ "usage": {
+  "input_tokens": 114,
+  "output_tokens": 56,
+  "ms": 8889
+ }
+}

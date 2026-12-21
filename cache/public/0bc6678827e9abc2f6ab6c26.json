@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"Yes, you can keep fish in an aquarium of ten gallons or less.\", \"citations\": [{\"clause\": \"C11\", \"quote\": \"Fish in an aquarium of ten gallons or less are permitted.\"}]}",
+ "usage": {
+  "input_tokens": 277,
+  "output_tokens": 56,
+  "ms": 7805
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "reply": "{\"status\": \"answered\", \"answer\": \"The tenant must acknowledge receipt of the Tenant Lead Law Notification and the Tenant Certification Form, but the lease does not explicitly prohibit painting the walls. However, any painting should be done with consideration to the presence of lead paint.\", \"citations\": [{\"clause\": \"C16\", \"quote\": \"Tenant acknowledges receipt of the Tenant Lead Law Notification and the Tenant Certification Form.\"}]}",
+ "usage": {
+  "input_tokens": 116,
+  "output_tokens": 88,
+  "ms": 12631
+ }
+}
